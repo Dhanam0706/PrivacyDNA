@@ -1,0 +1,9 @@
+streamlit
+easyocr
+presidio-analyzer
+presidio-anonymizer
+opencv-python-headless
+pillow
+pydub
+openai-whisper
+pandas
